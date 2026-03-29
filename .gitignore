@@ -1,0 +1,5 @@
+*.json
+gcp-key.json
+
+__pycache__/
+*.py[cod]
